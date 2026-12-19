@@ -1,0 +1,125 @@
+{
+ "format": 1,
+ "name": "LumenOS",
+ "channel": "lumen-updates",
+ "repo": "zackeryhayes22-spec/Luminos-",
+ "seq": 2,
+ "generated": "2026-12-19T21:59:26Z",
+ "updates": [
+  {
+   "id": "wifi-speed",
+   "version": "1.0.3",
+   "build": 103,
+   "kind": "system",
+   "title": "Wi-Fi that joins, a smoother Dock, one pointer size",
+   "notes": "Wi-Fi: LumenOS copies the Mac's Wi-Fi firmware from macOS by itself and names it the way the driver asks, so networks can be joined (1.0.2 named the calibration files wrongly: networks showed but would not join). Joining now waits for the connection and says why it failed. USB Ethernet adapters and iPhone or Android USB tethering work. The Dock no longer stutters when the pointer moves along it, the pointer is the same size everywhere, and the processor uses its own power states. A system update: it starts at the next restart.",
+   "from": "creators",
+   "requires_build": 0,
+   "date": "2026-12-19T21:51:43Z",
+   "size": 1833134080,
+   "sha256": "976edaf519fa48af3defa1e939b14226790523b4f2f16db609d8041ca90505f0",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0000",
+     "size": 94371840,
+     "sha256": "1ba05a7a11f58f1337bd90bbc3e8176d89b8e2fa4468ccf44ad40b283820400f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0001",
+     "size": 94371840,
+     "sha256": "d8135b7369f93a8cbcea9002b25091031c2792e9b86cb175b37fe1153582b112"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0002",
+     "size": 94371840,
+     "sha256": "cd2b19d081320776aea14997e256d5b5220a5f2e516605824f0805928e29db92"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0003",
+     "size": 94371840,
+     "sha256": "9d43ad6ceb8482b429ed7de42aa9aa73de564c12f58dd9cb4485fccdd3e5cc0f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0004",
+     "size": 94371840,
+     "sha256": "cec3d7e3979933a7e88393f4505f0f25a1af7338b35fdf97213e20de8af5d4b9"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0005",
+     "size": 94371840,
+     "sha256": "02b9843338f9886b83f3c2321dd796e386398e9d3733e5a044377a666e6af082"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0006",
+     "size": 94371840,
+     "sha256": "a083221bac011bd3825b36e3c1eaae7248dcbc1d141c5a445b8eacf98468876c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0007",
+     "size": 94371840,
+     "sha256": "fef9f653645379ae4769c08ad2841a1aba4eb8bb7b2c907109a9ee58ec9336b7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0008",
+     "size": 94371840,
+     "sha256": "0bd7f070a986feb274368bab2cc3a2e329683e06aa46412071a11f06c437f780"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0009",
+     "size": 94371840,
+     "sha256": "322017c76534611239bcfe409f691e5542c354e5ee728024d7632a5ef5b3bc79"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0010",
+     "size": 94371840,
+     "sha256": "5a2780c7dd9eb61f8cc4060a310f54a6a0eabe1db0847eb819573140229c1d4b"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0011",
+     "size": 94371840,
+     "sha256": "eaeb3cbae71c8c260dae4571f3e0c2bf14c64bb3d799aec5c31635d3e56dd74c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0012",
+     "size": 94371840,
+     "sha256": "1057d87ebf0e11878fb04c5dfeca4b4ff8005d85048de7046a19500690d3ccd2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0013",
+     "size": 94371840,
+     "sha256": "bfaa60fefc86465e999e8173530598d1d7115b6b6e5fc82c52c0cc08f85227f9"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0014",
+     "size": 94371840,
+     "sha256": "bee086d049a64e0252151126166e3d73b77f14f57e98f7ee944c4c00bead5f5c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0015",
+     "size": 94371840,
+     "sha256": "91bffacb2af209b5132b6f7d0cd65c2bdc6d4a896648a51279591a65b2d8b1e2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0016",
+     "size": 94371840,
+     "sha256": "8bcaa806f18810b4cbec504d1f63a1e67184949260ad2d9fce98fa51cab073ee"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0017",
+     "size": 94371840,
+     "sha256": "1549aa656f94dc1554e4ceae6cfa6a475a5f0fca40ac865e95ed332f9d171276"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0018",
+     "size": 94371840,
+     "sha256": "d8cf323d571c87391027b8ffe6ae1a7ac6f9ef6692e3f168b929d38d9c23ff51"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/adf3be69f8836a7873705612e956e5ffb3c23498/lumen-updates/bundles/103-wifi-speed/part-0019",
+     "size": 40069120,
+     "sha256": "d3672055751e8b9cc2ad1116d8f950c936a91e3d86086f475166c7fa4b99d710"
+    }
+   ]
+  }
+ ]
+}
