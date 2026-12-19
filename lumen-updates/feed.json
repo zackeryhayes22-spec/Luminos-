@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 3,
- "generated": "2026-12-19T23:33:28Z",
+ "seq": 4,
+ "generated": "2026-12-19T23:43:04Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -138,6 +138,26 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/f426cab5636b9db91a5202c355a11f23b4cc31a7/lumen-updates/bundles/104-install-fix/part-0000",
      "size": 61440,
      "sha256": "2a590e7e76598019e9dd53e6a248ebb0fe8509d274f0230a2dff7f907c6237f7"
+    }
+   ]
+  },
+  {
+   "id": "smooth-fix",
+   "version": "1.0.5",
+   "build": 105,
+   "kind": "layer",
+   "title": "No more Dock stutter or overheating from the assistant",
+   "notes": "The assistant's models now stay off the graphics chip completely. In 1.0.4 they still sent their heaviest work there, which made the Dock stutter, heated the Mac to 98\u00b0C and hung the graphics chip (the 'ErrorDeviceLost' message). The models use half the processor's cores at the lowest priority, no longer do a minute of setup work right after starting, and pause their own work when the Mac passes 92\u00b0C. Fix it on a 'Running hot' notice now stops the assistant's own models first and names what else is busy, without starting a model. Includes everything in 1.0.4 (Install LumenOS on the Mac's own SSD). Applies with a soft restart (a few seconds).",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-19T23:42:58Z",
+   "size": 71680,
+   "sha256": "793e9d1c3a963dea85f19262b9c143fffe35b1d2eae8fa3f80d9cdd8ed899803",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/f5905c23495163a624abcdb4a81fcbe320e176ab/lumen-updates/bundles/105-smooth-fix/part-0000",
+     "size": 71680,
+     "sha256": "793e9d1c3a963dea85f19262b9c143fffe35b1d2eae8fa3f80d9cdd8ed899803"
     }
    ]
   }
