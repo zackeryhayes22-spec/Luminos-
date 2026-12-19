@@ -1,0 +1,40 @@
+{
+ "format": 1,
+ "name": "LumenOS",
+ "channel": "lumen-updates-test",
+ "repo": "zackeryhayes22-spec/Luminos-",
+ "seq": 1,
+ "generated": "2026-12-19T19:18:30Z",
+ "updates": [
+  {
+   "id": "channel-test",
+   "version": "1.0.1-channeltest",
+   "build": 9001,
+   "kind": "layer",
+   "title": "Update channel test",
+   "notes": "Harmless test: adds /usr/share/lumen/channel-test.txt",
+   "from": "creators",
+   "requires_build": 0,
+   "date": "2026-12-19T19:18:16Z",
+   "size": 3010560,
+   "sha256": "7cdac3ec451d5d4fe354e315fc656a76068d820359fdcbd485dd9759d6c74bba",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/d66db5327b0d93615151b9511c308d6e9ff363c6/lumen-updates-test/bundles/9001-channel-test/part-0000",
+     "size": 1048576,
+     "sha256": "c2dcd2ddea50fec523bc628a353325bedddf6290082b37b5a868f79964a808a0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/d66db5327b0d93615151b9511c308d6e9ff363c6/lumen-updates-test/bundles/9001-channel-test/part-0001",
+     "size": 1048576,
+     "sha256": "a328efd644c422c55dfbd28bace325f54e82ea652271eeebf19d8aa1eee554fd"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/d66db5327b0d93615151b9511c308d6e9ff363c6/lumen-updates-test/bundles/9001-channel-test/part-0002",
+     "size": 913408,
+     "sha256": "eb9bbcec3243316d209cc8fe5396d7ab245c4e78380d00dcd826e48bb0b1caa3"
+    }
+   ]
+  }
+ ]
+}
