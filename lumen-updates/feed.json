@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 10,
- "generated": "2026-12-20T18:01:56Z",
+ "seq": 11,
+ "generated": "2026-12-20T19:00:42Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -293,6 +293,31 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a023ad5bf530b3ca733cfafe7aecd924d768ecb9/lumen-updates/bundles/112-diagnostics-fix/part-0001",
      "size": 43417600,
      "sha256": "92faea707387a4783215d5036119d612751ba205017ca4e51386b6fa4b27fe77"
+    }
+   ]
+  },
+  {
+   "id": "clicks-and-logs",
+   "version": "1.0.5.6",
+   "build": 113,
+   "kind": "layer",
+   "title": "LumenOS 1.0.5.6",
+   "notes": "Full screen you can always leave, clicks that never stop working, Browser downloads to Downloads, the Browser's grey bars gone, your folders in Files, and fixes for the errors in this Mac's own logs (clock, Nearby Sharing, alarms, videos keep the display awake).",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T18:56:21Z",
+   "size": 138690560,
+   "sha256": "ee7478c4e87dafea729af1d78cd7af1893377960284d376e7500053415602c2f",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/2a8de866b013b110e5d05b3e19b67660414bd48d/lumen-updates/bundles/113-clicks-and-logs/part-0000",
+     "size": 94371840,
+     "sha256": "fd34e45141d41bd1f5cf4b62fd2afaefd8ecef8cde56b9068bbd80b97f973375"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/2a8de866b013b110e5d05b3e19b67660414bd48d/lumen-updates/bundles/113-clicks-and-logs/part-0001",
+     "size": 44318720,
+     "sha256": "dc1cf87ec0fbf0ea037b4ce755ac1f2213aded7c55024792dfb33f7702d2a506"
     }
    ]
   }
