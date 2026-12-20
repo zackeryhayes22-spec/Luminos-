@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 5,
- "generated": "2026-12-20T03:14:41Z",
+ "seq": 6,
+ "generated": "2026-12-20T08:02:06Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -178,6 +178,26 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/18cd2a1042ef4c13bdd9e4374ba85b11817e00b3/lumen-updates/bundles/106-polish-and-fixes/part-0000",
      "size": 1648640,
      "sha256": "cad6b84188cfcb4d773f859d738d1b4a2939580a5a1058afb6e56b65d4998da0"
+    }
+   ]
+  },
+  {
+   "id": "parity-1",
+   "version": "1.0.5.2",
+   "build": 107,
+   "kind": "layer",
+   "title": "Internet names always resolve; Mac text keys; every menu works; Settings search; Bluetooth audio",
+   "notes": "Software Update and websites no longer fail with 'name resolution' after Wi-Fi reconnects or the Mac wakes: LumenOS asks the network for its name servers again on every reconnect, falls back to public ones when the network gives none, and the updater tries again by itself. Text fields edit the Mac way: \u2318\u2190 and \u2318\u2192 go to the start or end of a line, \u2325\u2190 and \u2325\u2192 move by word, \u2325\u232b and \u2318\u232b delete a word or to the line's start, and the physical Control key gives \u2303A, \u2303E, \u2303K and the other Mac editing keys (Terminal still gets a real Control). Every menu item now reaches its app, including ones with [, ] or /. \u2303\u2325\u232b no longer quits the desktop. The Touch ID key locks the Mac, holding it sleeps, and \u2303 with it asks to shut down. Tooltips show \u2318 \u2325 \u21e7 \u2303. System Settings search finds the controls inside panes and jumps to them. Display size changes at once. Notifications show on the lock screen (with or without previews). Trash empties items older than 30 days when you ask it to; the assistant's two switches work; the Mac warns at 10% and 5% battery and sleeps at 3%; \u2318Q asks to save changes and can reopen your documents. Bluetooth headphones and speakers can play sound.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T05:13:39Z",
+   "size": 2406400,
+   "sha256": "721d81ffa59a6f1b320ec9cf4b7653cf8024a38012e210be33f1e2ef58e7bf6b",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/229282f0f5a179576a7beb32a8da26a5fc7fa9ff/lumen-updates/bundles/107-parity-1/part-0000",
+     "size": 2406400,
+     "sha256": "721d81ffa59a6f1b320ec9cf4b7653cf8024a38012e210be33f1e2ef58e7bf6b"
     }
    ]
   }
