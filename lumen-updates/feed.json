@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 9,
- "generated": "2026-12-20T17:51:00Z",
+ "seq": 10,
+ "generated": "2026-12-20T18:01:56Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -268,6 +268,31 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/090e524fb883cad24ebcfb77feabfbecdc7e95fc/lumen-updates/bundles/111-diagnostics/part-0001",
      "size": 43417600,
      "sha256": "182cd49535f3c8ff19bd5afb57d36de797322b1cdd74072eb4d4f26b8711f508"
+    }
+   ]
+  },
+  {
+   "id": "diagnostics-fix",
+   "version": "1.0.5.5.2",
+   "build": 112,
+   "kind": "layer",
+   "title": "LumenOS 1.0.5.5.2",
+   "notes": "Diagnostics fix: uploads to your repository no longer fail with 'update is not a fast forward' when two start at once. Includes everything in 1.0.5.5.1.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T18:01:39Z",
+   "size": 137789440,
+   "sha256": "b39b019e6fbbadeae1953c5298ea1e75c462239687b97407db13bb0fbc78e2cc",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a023ad5bf530b3ca733cfafe7aecd924d768ecb9/lumen-updates/bundles/112-diagnostics-fix/part-0000",
+     "size": 94371840,
+     "sha256": "a1f977bdc8eca0c6a6bb17bc5d42f745b2e1f4bab1baa41492920412c261f820"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a023ad5bf530b3ca733cfafe7aecd924d768ecb9/lumen-updates/bundles/112-diagnostics-fix/part-0001",
+     "size": 43417600,
+     "sha256": "92faea707387a4783215d5036119d612751ba205017ca4e51386b6fa4b27fe77"
     }
    ]
   }
