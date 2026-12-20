@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 6,
- "generated": "2026-12-20T08:02:06Z",
+ "seq": 7,
+ "generated": "2026-12-20T10:24:57Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -198,6 +198,26 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/229282f0f5a179576a7beb32a8da26a5fc7fa9ff/lumen-updates/bundles/107-parity-1/part-0000",
      "size": 2406400,
      "sha256": "721d81ffa59a6f1b320ec9cf4b7653cf8024a38012e210be33f1e2ef58e7bf6b"
+    }
+   ]
+  },
+  {
+   "id": "parity-2",
+   "version": "1.0.5.3",
+   "build": 108,
+   "kind": "layer",
+   "title": "Dock, windows and desktop like a Mac; Files, Spotlight and notifications filled in; faster",
+   "notes": "Windows: \u2318H hides, minimize goes into the Dock with the Genie or Scale effect, the green button opens a real Full Screen space (rest on it for tiling choices), Sequoia-style halves and quarters by dragging or with \u2303\u2318 arrows, App Expos\u00e9 with \u2303\u2193 or a three-finger swipe down, and the Window menu lists the app's windows. Dock: right-click menus (Keep in Dock, Open at Login, Show in Files, Quit), drag to add, remove and reorder, drop files on apps or the Trash, bouncing and badges, a Downloads stack, left or right position and a real magnification wave. Files on the desktop now show as icons. Drag and drop works between all apps. Files gets Make Alias, rename several items, Share, a preview pane, full Get Info and network servers; Launchpad gets folders; Spotlight finds contacts, events, reminders, mail, notes and settings; notifications can be answered from the banner and grouped, with widgets in Notification Center; Control Center can be edited. Apps open about 40% faster, the Mac sits idle at a fifth of the processor use it had, and Spotlight indexes new files in seconds. 'osctl perf' measures this Mac against macOS.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T08:08:39Z",
+   "size": 2846720,
+   "sha256": "6432024cca3ef949314d17c0b363041bb1a6a5e6d6dc55e49dd8ded2b130389f",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/09da14b9d49792bedc6b5e4724856ac30ac795b2/lumen-updates/bundles/108-parity-2/part-0000",
+     "size": 2846720,
+     "sha256": "6432024cca3ef949314d17c0b363041bb1a6a5e6d6dc55e49dd8ded2b130389f"
     }
    ]
   }
