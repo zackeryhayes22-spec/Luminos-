@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 12,
- "generated": "2026-12-20T20:47:04Z",
+ "seq": 13,
+ "generated": "2026-12-20T22:47:27Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -343,6 +343,36 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/7c0919305adb007c64938bf85220e34cdf4679e2/lumen-updates/bundles/114-files-explorer/part-0001",
      "size": 44492800,
      "sha256": "1ecf978dca2232ba7cbfd89a2cc0194504e5f91af2a80d580c44f679df616ef8"
+    }
+   ]
+  },
+  {
+   "id": "windows-programs",
+   "version": "1.0.5.8",
+   "build": 115,
+   "kind": "layer",
+   "title": "Windows programs and Wi-Fi that stays connected",
+   "notes": "Run Windows programs. Download a .exe or .msi in Browser and open it from Files or the download list: installers put their programs in Launchpad, Spotlight and the Dock with their own icons, and deleting one in Launchpad uninstalls it. Programs run through Wine, so no copy of Windows is needed.\n\nWi-Fi joins while LumenOS starts, before the desktop appears, is connected again the moment the Mac wakes, and LumenOS no longer drops it over a brief hiccup.\n\nLong window titles now end in an ellipsis.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T22:46:10Z",
+   "size": 266639360,
+   "sha256": "e01bb4774dcfaebdf93d56290d63f36033d92093932dcf9f8dff74c3459dcc9d",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a1655bee4720dbbb8e9f83ddd1556682592c88d9/lumen-updates/bundles/115-windows-programs/part-0000",
+     "size": 94371840,
+     "sha256": "166780da0ffca55d3be1a4d719e1b48573da833b720e9eec03ad61dc387adc1a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a1655bee4720dbbb8e9f83ddd1556682592c88d9/lumen-updates/bundles/115-windows-programs/part-0001",
+     "size": 94371840,
+     "sha256": "2a402d19045ad81cb3474f5758443fd38cd7833c1a3f8eb003e26acc1e67d018"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a1655bee4720dbbb8e9f83ddd1556682592c88d9/lumen-updates/bundles/115-windows-programs/part-0002",
+     "size": 77895680,
+     "sha256": "1303c41f2b5a05584d66859ab090c6cc7ad20824ff6793f605decf285284be1b"
     }
    ]
   }
