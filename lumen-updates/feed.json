@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 7,
- "generated": "2026-12-20T10:24:57Z",
+ "seq": 8,
+ "generated": "2026-12-20T15:01:55Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -218,6 +218,31 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/09da14b9d49792bedc6b5e4724856ac30ac795b2/lumen-updates/bundles/108-parity-2/part-0000",
      "size": 2846720,
      "sha256": "6432024cca3ef949314d17c0b363041bb1a6a5e6d6dc55e49dd8ded2b130389f"
+    }
+   ]
+  },
+  {
+   "id": "parity-4",
+   "version": "1.0.5.5",
+   "build": 110,
+   "kind": "layer",
+   "title": "Sharing, VPN, Chinese/Japanese/Korean typing, Dock badges, Mail notifications you can answer, and more apps",
+   "notes": "This update brings two batches together. Sharing: file sharing (SMB), screen sharing, remote login and Internet Sharing in Settings. VPN (WireGuard) in Settings and Control Center. Users and the login window, Screen Time, keychain, location. Input sources with Chinese, Japanese and Korean typing, spell check and autocorrect, editable shortcuts. Menu bar items you can choose, banners with buttons and Reply. Accessibility: zoom, colour filters, on-screen keyboard, Night Shift schedule, display arrangement. Dock badges from notifications and Software Update, and progress bars for copies. Mail tells you about new mail and you can reply from the notification. Dates, times and numbers follow your region. Right-click menus in text fields show \u2318 shortcuts. Space plays and pauses in TV, Music, Podcasts, Voice Memos and Photos. Picture in Picture and Stickies can float above other windows. Drag files from the desktop into apps. Hot corners can need a key held. Choose your default web browser. Mail send later, Preview text recognition, Voice Memos transcription, Disk Utility S.M.A.R.T., Terminal with zsh, git and ssh, Archive Utility for zip, 7z and RAR. New apps: Dictionary, Stickies, Chess, Shortcuts.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T14:54:01Z",
+   "size": 137779200,
+   "sha256": "38397776f9e36cc7a4a68dc72160e807116d4da003c5bb0e30ffd3b298617886",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/f969f41d25755751c3b8ed216f8e623b3d8ca285/lumen-updates/bundles/110-parity-4/part-0000",
+     "size": 94371840,
+     "sha256": "98ae9123563535bf694ebd7ab0c87f4112d649fad5b47f115a58e569e067aaba"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/f969f41d25755751c3b8ed216f8e623b3d8ca285/lumen-updates/bundles/110-parity-4/part-0001",
+     "size": 43407360,
+     "sha256": "97d1387c1932e338c39755d2d3faa0828fd28bb7ca2336a2b371c96c0e4f1dea"
     }
    ]
   }
