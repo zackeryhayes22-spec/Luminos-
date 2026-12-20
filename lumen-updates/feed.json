@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 11,
- "generated": "2026-12-20T19:00:42Z",
+ "seq": 12,
+ "generated": "2026-12-20T20:47:04Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -318,6 +318,31 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/2a8de866b013b110e5d05b3e19b67660414bd48d/lumen-updates/bundles/113-clicks-and-logs/part-0001",
      "size": 44318720,
      "sha256": "dc1cf87ec0fbf0ea037b4ce755ac1f2213aded7c55024792dfb33f7702d2a506"
+    }
+   ]
+  },
+  {
+   "id": "files-explorer",
+   "version": "1.0.5.7",
+   "build": 114,
+   "kind": "layer",
+   "title": "LumenOS 1.0.5.7",
+   "notes": "Files works like File Explorer, in the LumenOS look: tabs, an address bar you can type in, Back, Forward and Up, a navigation pane with Home, Quick access and This PC, Details by default with eight layouts, Details and Preview panes, Explorer's keys and menus, copy progress you can pause, Replace or Skip choices, Compress to ZIP, Copy as path and Properties. New document icons that are clear at every size. Big folders open without pauses. The battery in the menu bar turns green with a lightning bolt on the charger, and plugging in plays a short charging tone (quiet, and silent when muted). Wi-Fi comes back after sleep: the Wi-Fi chip is restarted for sleep, and a chip that stops answering is restarted by itself.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T20:24:09Z",
+   "size": 138864640,
+   "sha256": "f8ea5ce3b41396ebed2ecdc711e941a58f9f7a96189b9739a7004c3cf015d2ea",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/7c0919305adb007c64938bf85220e34cdf4679e2/lumen-updates/bundles/114-files-explorer/part-0000",
+     "size": 94371840,
+     "sha256": "9a48d4845498124485f6e9ce6ff96e17ae873f4a178ac622e776c751e90805bd"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/7c0919305adb007c64938bf85220e34cdf4679e2/lumen-updates/bundles/114-files-explorer/part-0001",
+     "size": 44492800,
+     "sha256": "1ecf978dca2232ba7cbfd89a2cc0194504e5f91af2a80d580c44f679df616ef8"
     }
    ]
   }
