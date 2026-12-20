@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 8,
- "generated": "2026-12-20T15:01:55Z",
+ "seq": 9,
+ "generated": "2026-12-20T17:51:00Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -243,6 +243,31 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/f969f41d25755751c3b8ed216f8e623b3d8ca285/lumen-updates/bundles/110-parity-4/part-0001",
      "size": 43407360,
      "sha256": "97d1387c1932e338c39755d2d3faa0828fd28bb7ca2336a2b371c96c0e4f1dea"
+    }
+   ]
+  },
+  {
+   "id": "diagnostics",
+   "version": "1.0.5.5.1",
+   "build": 111,
+   "kind": "layer",
+   "title": "LumenOS 1.0.5.5.1",
+   "notes": "Diagnostics: System Settings > Privacy & Security > Diagnostics sends this Mac's logs, with passwords and keys removed, to your own private GitHub repository, and keeps every start-up's logs across restarts. Includes everything in 1.0.5.5.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-20T17:34:31Z",
+   "size": 137789440,
+   "sha256": "10f34f22a14e9b065dd418cd7563f16d599eb587c4bc6674e0c6120d8a609d2b",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/090e524fb883cad24ebcfb77feabfbecdc7e95fc/lumen-updates/bundles/111-diagnostics/part-0000",
+     "size": 94371840,
+     "sha256": "a7c2a1f8b5a5de2730ffaba706a4edded3f25a3921f2761cefac1e26847b36e1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/090e524fb883cad24ebcfb77feabfbecdc7e95fc/lumen-updates/bundles/111-diagnostics/part-0001",
+     "size": 43417600,
+     "sha256": "182cd49535f3c8ff19bd5afb57d36de797322b1cdd74072eb4d4f26b8711f508"
     }
    ]
   }
