@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 13,
- "generated": "2026-12-20T22:47:27Z",
+ "seq": 14,
+ "generated": "2026-12-21T01:42:41Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -373,6 +373,36 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/a1655bee4720dbbb8e9f83ddd1556682592c88d9/lumen-updates/bundles/115-windows-programs/part-0002",
      "size": 77895680,
      "sha256": "1303c41f2b5a05584d66859ab090c6cc7ad20824ff6793f605decf285284be1b"
+    }
+   ]
+  },
+  {
+   "id": "update-116-update-and-wifi-fixes",
+   "version": "1.0.5.8.1",
+   "build": 116,
+   "kind": "layer",
+   "title": "Software Update and Wi-Fi fixes",
+   "notes": "Software Update downloads an update once even when Check Now and Update Now are pressed together (1.0.5.8 could arrive damaged that way). The Wi-Fi chip no longer stays switched off after a long sleep until a restart; it is restarted in place. The firmware import no longer reports a copy error. Names on the local network (printer.local) resolve. Start-up waits up to 6 s for Wi-Fi before the desktop, and the Welcome waits for the desktop.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-21T01:41:56Z",
+   "size": 266670080,
+   "sha256": "979079624e70001963b5391e2253a452d35bbcc464897490e764570b9fee0302",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/cba693dee78820d83cb0143bd57cb2a40251585a/lumen-updates/bundles/116-update-116-update-and-wifi-fixes/part-0000",
+     "size": 94371840,
+     "sha256": "f60c2d08a47cada4fbca67305c1be08fa078146fa62ccbdd66fc7fd6b5bef0aa"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/cba693dee78820d83cb0143bd57cb2a40251585a/lumen-updates/bundles/116-update-116-update-and-wifi-fixes/part-0001",
+     "size": 94371840,
+     "sha256": "755fc5ce313a54170638e572c79d2b23bb33dcd5ceba9b11af9b72cfd3e2c8bb"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/cba693dee78820d83cb0143bd57cb2a40251585a/lumen-updates/bundles/116-update-116-update-and-wifi-fixes/part-0002",
+     "size": 77926400,
+     "sha256": "1fcf8bded2859d960829763724cdc2d5429a755e22620537589ead69840bce38"
     }
    ]
   }
