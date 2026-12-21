@@ -3,8 +3,8 @@
  "name": "LumenOS",
  "channel": "lumen-updates",
  "repo": "zackeryhayes22-spec/Luminos-",
- "seq": 14,
- "generated": "2026-12-21T01:42:41Z",
+ "seq": 15,
+ "generated": "2026-12-21T16:28:40Z",
  "updates": [
   {
    "id": "wifi-speed",
@@ -403,6 +403,41 @@
      "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/cba693dee78820d83cb0143bd57cb2a40251585a/lumen-updates/bundles/116-update-116-update-and-wifi-fixes/part-0002",
      "size": 77926400,
      "sha256": "1fcf8bded2859d960829763724cdc2d5429a755e22620537589ead69840bce38"
+    }
+   ]
+  },
+  {
+   "id": "2.0p1u",
+   "version": "2.0 preview 1",
+   "build": 119,
+   "kind": "layer",
+   "title": "2.0 Preview 1",
+   "notes": "LumenOS 2.0 Preview 1: three new themes and a new family of icons. Choose Inlay, Nocturne or Fold in System Settings > Appearance > Theme, each in light and dark. Each brings its own colours, type, shapes, accent, window signs and wallpaper; Nocturne keeps the Dock as a spine on the left. In a theme every app icon joins the new rising-edge family, including apps you install yourself (Windows programs, Linux apps, downloads), and file types and folders get the new pictures. The glass look stays as LumenOS Pre-2.0 at the end of the list, and nothing changes until you pick a theme. Also: new fonts, the Dock shrinks to fit when it is full, Launchpad shows your wallpaper in the themes, apps no longer ask to control this computer when they open, and old updates are cleared from disk.",
+   "from": "creators",
+   "requires_build": 103,
+   "date": "2026-12-21T16:27:56Z",
+   "size": 292403200,
+   "sha256": "b473a8a9a8d4b1fe37cc4e5e755e5bdb21761e34cb42818ef6830334099b8e38",
+   "parts": [
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/227b5d30078e4fe2229587e0ddca53f2f7ba65fe/lumen-updates/bundles/119-2.0p1u/part-0000",
+     "size": 94371840,
+     "sha256": "1824a6b1811be19a467f7c7d01d60edd53eb5c379654efa1e2ec568d5f7ee901"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/227b5d30078e4fe2229587e0ddca53f2f7ba65fe/lumen-updates/bundles/119-2.0p1u/part-0001",
+     "size": 94371840,
+     "sha256": "a65b34e394e8d984050a240e38c56964b8b0f2e4171034059b0d173986365b8d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/227b5d30078e4fe2229587e0ddca53f2f7ba65fe/lumen-updates/bundles/119-2.0p1u/part-0002",
+     "size": 94371840,
+     "sha256": "2884523621fc747722078e8de99618cb7dd11b6e11b306517c77856483042308"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/zackeryhayes22-spec/Luminos-/227b5d30078e4fe2229587e0ddca53f2f7ba65fe/lumen-updates/bundles/119-2.0p1u/part-0003",
+     "size": 9287680,
+     "sha256": "67527580350e6f243a94b2e276ffb219ae2e71fcaaf1bfe97c5be6b1482f47d7"
     }
    ]
   }
